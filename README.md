@@ -26,7 +26,7 @@ In October 2020, the European Union adopted the **Reinforced Youth Guarantee** (
 
 To separate genuine policy acceleration from pre-existing secular trends, we estimate a Two-Way Fixed Effects DiD model augmented with unit-specific linear time trends:
 
-\[Y_{it} = \alpha_i + \lambda_t + \gamma_i t + \beta (\text{EU}_i \times \text{Post2021}_t) + \epsilon_{it}\]
+$$Y_{it} = \alpha_i + \lambda_t + \gamma_i t + \beta (\text{EU}_i \times \text{Post2021}_t) + \epsilon_{it}$$
 
 * **Treatment Group (n = 12):** `AUT`, `BEL`, `DEU`, `ESP`, `FIN`, `FRA`, `GRC`, `ITA`, `NLD`, `POL`, `PRT`, `SWE`
 * **Control Group (n = 4):** `CHE` (Switzerland), `GBR` (United Kingdom), `ISL` (Iceland), `NOR` (Norway). *(Note: `TUR` is excluded from the primary specification due to distinct macroeconomic volatility, though retained in the raw dataset).*
