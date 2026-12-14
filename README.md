@@ -26,7 +26,7 @@ In October 2020, the European Union adopted the **Reinforced Youth Guarantee** (
 
 To separate genuine policy acceleration from pre-existing secular trends, we estimate a Two-Way Fixed Effects DiD model augmented with unit-specific linear time trends:
 
-\[Y_{it} = \alpha_i + \lambda_t + \gamma_i t + \beta (\text{EU}_i \times \text{Post2021}_t) + \epsilon_{it}\]
+\$$Y_{it} = \alpha_i + \lambda_t + \gamma_i t + \beta (\text{EU}_i \times \text{Post2021}_t) + \epsilon_{it}$$
 
 * **Treatment Group (n = 12):** `AUT`, `BEL`, `DEU`, `ESP`, `FIN`, `FRA`, `GRC`, `ITA`, `NLD`, `POL`, `PRT`, `SWE`
 * **Control Group (n = 4):** `CHE` (Switzerland), `GBR` (United Kingdom), `ISL` (Iceland), `NOR` (Norway). *(Note: `TUR` is excluded from the primary specification due to distinct macroeconomic volatility, though retained in the raw dataset).*
@@ -40,9 +40,9 @@ To separate genuine policy acceleration from pre-existing secular trends, we est
 │   ├── raw/          # Unmodified World Bank / ILOSTAT bulk CSV & metadata files
 │   └── processed/    # Cleaned country-year panel (eu_neet_panel_2013_2024.csv)
 ├── scripts/
-│   ├── 01_eurostat_veri_cekme.R                      # Automated API data ingestion
-│   ├── 02_nedensel_analiz.R                          # Baseline TWFE DiD & 2017 placebo test
-│   └── 03_trend_duzeltmeli_analiz_ve_grafikler.R     # Country-trend DiD, Event Study & visuals
+│   ├── 01_data_ingestion.R                      # Automated API data ingestion
+│   ├── 02_baseline_did_and_placebo.R                          # Baseline TWFE DiD & 2017 placebo test
+│   └── 03_trend_adjusted_did_and_plots.R     # Country-trend DiD, Event Study & visuals
 └── visuals/          # Publication-ready PNG charts
 ```
 
